@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Product Promo — Campaign</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1 class="brand">Your Product</h1>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="media">
+        <video id="promoVideo" controls poster="poster.jpg">
+          <source src="WhatsApp Video 2025-11-20 at 15.22.41.mp4" type="video/mp4" />
+          <!-- Replace promo.mp4 with your video file or embed an iframe instead -->
+          Your browser doesn't support embedded videos.
+        </video>
+      </div>
+
+      <aside class="pledge-panel">
+        <div class="stats">
+          <div class="stat">
+            <div class="label">Supported</div>
+            <div id="supportersCount" class="value">0</div>
+          </div>
+          <div class="stat">
+            <div class="label">Pledged</div>
+            <div id="totalPledged" class="value">$0</div>
+          </div>
+        </div>
+
+        <div class="support-actions">
+          <div class="preset-buttons">
+            <button class="preset" data-amount="10">$10</button>
+            <button class="preset" data-amount="25">$25</button>
+            <button class="preset" data-amount="50">$50</button>
+          </div>
+
+          <div class="custom">
+            <label for="customAmount">Custom amount</label>
+            <input id="customAmount" type="number" min="1" placeholder="Enter amount" />
+          </div>
+
+          <button id="supportBtn" class="support-btn">Support this project</button>
+        </div>
+      </aside>
+    </section>
+
+    <section class="details">
+      <h2>About the product</h2>
+      <p>Write a short paragraph introducing your product, its purpose, and key features. Add images or more sections below as needed.</p>
+      <h3>More details</h3>
+      <p>Longer description and any stretch goals, timeline or technical details go here.</p>
+    </section>
+
+    <section class="comments">
+      <h2>Supporter comments</h2>
+      <div id="commentsList" class="comments-list"></div>
+
+      <form id="commentForm" class="comment-form">
+        <input id="commentName" placeholder="Your name" required />
+        <textarea id="commentText" placeholder="Your comment" required></textarea>
+        <button type="submit">Add comment</button>
+      </form>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
